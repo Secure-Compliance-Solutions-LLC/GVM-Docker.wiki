@@ -1,1 +1,1 @@
-Welcome to the GVM-Docker wiki!
+Greenbone Vulnerability Management (GVM) and OpenVAS Docker Image Wiki
