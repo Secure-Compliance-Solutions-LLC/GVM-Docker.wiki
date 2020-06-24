@@ -5,3 +5,5 @@ To implement this fix, run the following command AFTER you finished the rest of 
 ```shell
 docker exec -it gvm bash -exec "/reportFix.sh"
 ```
+
+Note: we have used the container name gvm to be consistent with the rest of the documentation. Modify the command accordingly.
