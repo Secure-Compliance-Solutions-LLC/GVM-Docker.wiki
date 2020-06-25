@@ -7,6 +7,11 @@ You can upgrade the database with this command:
 ```shell
 docker run --tty --rm --volume gvm-data:/data --name temp securecompliance/gvm:upgrade-database
 ```
+or 
+
+```shell
+docker run --tty --rm --volume /docker/apps/gvm/storage/data:/data --name upgrade-database-temp securecompliance/gvm:upgrade-database
+```
 
 After upgrading the database or if you did not need to upgrade continue below.
 
